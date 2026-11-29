@@ -2,6 +2,7 @@
   system,
   username,
   home-manager,
+  neorex,
   pkgs,
 }:
 let
@@ -55,6 +56,7 @@ in
           lazygit
           mise
           navi
+          neorex.packages.${system}.default
           neovim
           nkf
           nix-zsh-completions

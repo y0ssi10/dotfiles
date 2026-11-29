@@ -15,6 +15,7 @@
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    neorex.url = "github:alexrlocke/neorex";
   };
 
   outputs =
@@ -24,6 +25,7 @@
       home-manager,
       nix-darwin,
       treefmt-nix,
+      neorex,
       ...
     }:
     let
@@ -38,6 +40,7 @@
           inherit
             system
             home-manager
+            neorex
             pkgs
             username
             ;
