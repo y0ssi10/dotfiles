@@ -16,16 +16,25 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     neorex.url = "github:alexrlocke/neorex";
+    agent-skills = {
+      url = "github:Kyure-A/agent-skills-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    janestreet-agent-skills = {
+      url = "github:janestreet/agent_skills";
+      flake = false;
+    };
   };
 
   outputs =
-    {
+    inputs@{
       self,
       nixpkgs,
       home-manager,
       nix-darwin,
       treefmt-nix,
       neorex,
+      agent-skills,
       ...
     }:
     let
@@ -38,8 +47,10 @@
         username:
         import ./nix/home-manager {
           inherit
+            inputs
             system
             home-manager
+            agent-skills
             neorex
             pkgs
             username

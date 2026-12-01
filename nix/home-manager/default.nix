@@ -1,7 +1,9 @@
 {
+  inputs,
   system,
   username,
   home-manager,
+  agent-skills,
   neorex,
   pkgs,
 }:
@@ -15,7 +17,11 @@ in
 {
   default = home-manager.lib.homeManagerConfiguration {
     inherit pkgs;
+    extraSpecialArgs = {
+      inherit inputs;
+    };
     modules = [
+      agent-skills.homeManagerModules.default
       {
         home = {
           inherit username;
@@ -23,6 +29,18 @@ in
           stateVersion = "25.11";
         };
         programs.home-manager.enable = true;
+      }
+      {
+        programs.agent-skills = {
+          enable = true;
+          sources = {
+            janestreet = {
+              input = "janestreet-agent-skills";
+            };
+          };
+          skills.enableAll = true;
+          targets.agents.enable = true;
+        };
       }
       {
         home.packages = with pkgs; [
@@ -125,7 +143,6 @@ in
               "gnupg/gpg-agent.conf".source = ./../../.config/gnupg/gpg-agent.conf;
             };
           };
-          home.file.".agents/skills".source = outOfStore ".config/agents/skills";
           home.activation.gnupgPermissions = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
             mkdir -p "${homeDirectory}/.local/share/gnupg"
             chmod 700 "${homeDirectory}/.local/share/gnupg"
