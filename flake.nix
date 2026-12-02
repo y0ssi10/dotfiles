@@ -24,6 +24,10 @@
       url = "github:janestreet/agent_skills";
       flake = false;
     };
+    yomiyasu = {
+      url = "github:nanaism/yomiyasu";
+      flake = false;
+    };
   };
 
   outputs =

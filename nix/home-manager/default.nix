@@ -37,6 +37,10 @@ in
             janestreet = {
               input = "janestreet-agent-skills";
             };
+            yomiyasu = {
+              input = "yomiyasu";
+              subdir = "skills";
+            };
           };
           skills.enableAll = true;
           targets.agents.enable = true;
