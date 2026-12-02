@@ -43,6 +43,8 @@
         ApplePressAndHoldEnabled = false;
         # Enable mouse swipe navigate with scrolls
         AppleEnableMouseSwipeNavigateWithScrolls = true;
+        # Enable trackpad swipe navigate with scrolls
+        AppleEnableSwipeNavigateWithScrolls = true;
         AppleInterfaceStyle = "Dark";
         NSAutomaticCapitalizationEnabled = false;
         NSAutomaticPeriodSubstitutionEnabled = false;
@@ -103,10 +105,35 @@
       screencapture = {
         # Set target to clipboard
         target = "clipboard";
+        # Disable drop shadow around screencaptures
+        disable-shadow = true;
       };
       spaces = {
         # Disable spanning displays for spaces
         spans-displays = false;
+      };
+      trackpad = {
+        # Disable three-finger horizontal and vertical swipe gestures
+        TrackpadThreeFingerHorizSwipeGesture = 0;
+        TrackpadThreeFingerVertSwipeGesture = 0;
+      };
+      CustomUserPreferences = {
+        NSGlobalDomain = {
+          # Disable rubber-band scrolling
+          NSScrollViewRubberbanding = false;
+        };
+        "com.apple.desktopservices" = {
+          # Disable .DS_Store on network disks
+          DSDontWriteNetworkStores = true;
+        };
+        "com.apple.finder" = {
+          # Disable all Finder animations
+          DisableAllAnimations = true;
+          # Show tab bar in Finder
+          ShowTabView = true;
+          # Disable Get Info pane animations
+          AnimateInfoPanes = false;
+        };
       };
     };
     keyboard = {
