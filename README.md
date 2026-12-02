@@ -17,17 +17,15 @@ Or clone manually and run `./install.sh`. You'll be prompted to choose steps:
 
 | key | what it does |
 | --- | --- |
-| `d` | download this repo to `~/workspace/github.com/y0ssi10/dotfiles` |
-| `l` | symlink dotfiles into `$HOME` |
 | `i` | install Xcode CLT, Homebrew, Nix |
-| `b` | bootstrap nix-darwin (`nix run`) |
+| `d` | download this repo to `~/workspace/github.com/y0ssi10/dotfiles` |
+| `b` | bootstrap nix-darwin / home-manager (`nix run`) |
 | `m` | install mise-managed tool versions |
-| `a` | download and symlink dotfiles (`d` + `l`) |
+| `a` | run all of the above (`i` + `d` + `b` + `m`) |
 
-You can combine choices, e.g. `dl`.
+You can combine choices, e.g. `idb`.
 
-Applications are managed by Home Manager and nix-darwin. Use `i` to install
-prerequisites and `b` to apply the Nix configuration; the old `s` option is removed.
+Applications and dotfile symlinks are managed by Home Manager and nix-darwin.
 
 ## Layout
 
