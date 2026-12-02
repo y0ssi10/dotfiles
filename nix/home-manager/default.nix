@@ -41,8 +41,21 @@ in
               input = "yomiyasu";
               subdir = "skills";
             };
+            mattpocock-productivity = {
+              input = "mattpocock-skills";
+              subdir = "skills/productivity";
+            };
           };
-          skills.enableAll = true;
+          skills = {
+            enableAll = [
+              "janestreet"
+              "yomiyasu"
+            ];
+            enable = [
+              "grill-me"
+              "grilling"
+            ];
+          };
           targets.agents.enable = true;
         };
       }

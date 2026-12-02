@@ -72,6 +72,22 @@
         "type": "github"
       }
     },
+    "mattpocock-skills": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796078521,
+        "narHash": "sha256-iN7Ynrt9tr+unpt0f1/hgc09jt/Ob0TnVFA+NRUkIKY=",
+        "owner": "mattpocock",
+        "repo": "skills",
+        "rev": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mattpocock",
+        "repo": "skills",
+        "type": "github"
+      }
+    },
     "neorex": {
       "inputs": {
         "nixpkgs": "nixpkgs",
@@ -148,6 +164,7 @@
         "agent-skills": "agent-skills",
         "home-manager": "home-manager",
         "janestreet-agent-skills": "janestreet-agent-skills",
+        "mattpocock-skills": "mattpocock-skills",
         "neorex": "neorex",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs_2",

@@ -28,6 +28,10 @@
       url = "github:nanaism/yomiyasu";
       flake = false;
     };
+    mattpocock-skills = {
+      url = "github:mattpocock/skills";
+      flake = false;
+    };
   };
 
   outputs =
