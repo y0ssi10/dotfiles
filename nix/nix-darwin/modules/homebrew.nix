@@ -12,6 +12,8 @@
     brews = [
       # Terminal reader for PDFs, Markdown, diffs and more
       "deepanshumishraa/tap/leaf"
+      # Deep clean and optimize your Mac
+      "mole"
       # Pinentry for GPG on Mac
       "pinentry-mac"
     ];
