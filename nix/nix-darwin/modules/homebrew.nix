@@ -20,8 +20,8 @@
       "bitwarden"
       # Terminal-based AI coding assistant
       "claude-code"
-      # Write, edit, and chat about your code with AI
-      "cursor"
+      # Write, edit, and chat about your code with AI (formerly Cursor)
+      "grok-build-app"
       # Command-line agent for Cursor
       "cursor-cli"
       # Dia browser
