@@ -5,7 +5,13 @@
       autoUpdate = true;
       cleanup = "uninstall";
     };
+    taps = [
+      # Tap for leaf
+      "deepanshumishraa/tap"
+    ];
     brews = [
+      # Terminal reader for PDFs, Markdown, diffs and more
+      "deepanshumishraa/tap/leaf"
       # Pinentry for GPG on Mac
       "pinentry-mac"
     ];
